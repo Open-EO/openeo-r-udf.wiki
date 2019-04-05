@@ -1,7 +1,7 @@
 ## Introducing the file-based R UDF service
 
 ### Overview of Strategy
-![Strategy 1](https://github.com/Open-EO/openeo-r-udf/blob/master/data/strategy_1.png)
+![Strategy 1](https://github.com/Open-EO/openeo-r-udf/blob/master/man/figures/strategy_1.png)
 
 ### Background
 The file-based R UDF service works on the concept that it is possible to have a common storage space which is accessible feasibly by both the backends as well as the R UDF service. Then, when a UDF is encountered in the process graph by the backend, it writes the intermediate results to that disk in the form of generic GeoTIFF files along with a look-up table (in the form of a CSV file) which contains information on which file corresponds to which time-step and band along with some redundant information such as their spatial and temporal extents. Control is transferred to the user's UDF script file which would then
